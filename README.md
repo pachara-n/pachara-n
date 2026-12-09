@@ -13,18 +13,6 @@
 
 </div>
 
-### `workspace.gif`
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/pachara-n/pachara-n/main/assets/profile/workspace.gif" width="100%" alt="Pachara Nokroy's Midnight IDE Pixel Art Workspace" />
-</p>
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/pachara-n/pachara-n/main/assets/profile/divider.svg" width="100%" alt="" />
-
-<br/>
-
 ### `stack.json`
 
 <p align="left">
@@ -39,6 +27,18 @@
     <img src="https://raw.githubusercontent.com/pachara-n/pachara-n/main/assets/ai-tools/cursor.svg" width="44" height="44" alt="Cursor" title="Cursor" />
   </picture>
   <img src="https://raw.githubusercontent.com/pachara-n/pachara-n/main/assets/ai-tools/antigravity-color.svg" width="44" height="44" alt="Google Antigravity" title="Google Antigravity" />
+</p>
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/pachara-n/pachara-n/main/assets/profile/divider.svg" width="100%" alt="" />
+
+<br/>
+
+### `workspace.gif`
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/pachara-n/pachara-n/main/assets/profile/workspace.gif" width="100%" alt="Pachara Nokroy's Midnight IDE Pixel Art Workspace" />
 </p>
 
 <br/>
