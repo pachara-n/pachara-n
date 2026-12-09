@@ -13,35 +13,11 @@
 
 </div>
 
-### `projects.ts`
+### `workspace.gif`
 
-<table>
-<tr>
-<td valign="top" width="48%">
-
-#### Open Source
-
-- **[`skills-lint`](https://github.com/pachara-n/skills-lint)**  
-  CLI &amp; GitHub Action validating AI agent `SKILL.md` folders for missing files, broken frontmatter, and duplicates.  
-  `TypeScript` `CLI` `GitHub Action`
-
-- **[`bombgrid`](https://github.com/pachara-n/bombgrid)**  
-  GitHub Action that turns your contribution graph into an animated Bomberman SVG (running live below).  
-  `TypeScript` `SVG` `GitHub Action`
-
-</td>
-<td valign="top" width="52%">
-
-#### Production Systems &nbsp;·&nbsp; [`pachara.app ↗`](https://pachara.app)
-
-- **Faculty Room Booking** — Web platform with ThaID auth &amp; analytics (`Next.js` `NestJS` `PostgreSQL`)
-- **Messenger CRM Aggregator** — Meta Graph API webhooks &amp; real-time chat (`Next.js` `NestJS` `WebSockets`)
-- **Email-to-Drive Archiver** — Automated Google Workspace archiving &amp; LINE alerts (`NestJS` `Docker`)
-- **LINE LIFF Platform** — CMS-driven business pages (`Nuxt` `Strapi` `Supabase`)
-
-</td>
-</tr>
-</table>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/pachara-n/pachara-n/main/assets/profile/workspace.gif" width="100%" alt="Pachara Nokroy's Midnight IDE Pixel Art Workspace" />
+</p>
 
 <br/>
 
